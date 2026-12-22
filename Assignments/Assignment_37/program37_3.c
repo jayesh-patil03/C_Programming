@@ -9,7 +9,7 @@ typedef struct node
 
 //////////////////////////////////////////////////////////////////////////////////////////////////////////////////
 //
-//  Function Name   : DisplayPrime
+//  Function Name   : EvenAddition
 //  Input           : pointer, int
 //  Output          : int
 //  Description     : WAP which return addition of all even elements from singly linear linked list.
@@ -26,7 +26,6 @@ typedef struct node
 
 int EvenAddition(PNODE first)
 {
-    int i = 0;
     int isum = 0;
 
     while(first != NULL)
