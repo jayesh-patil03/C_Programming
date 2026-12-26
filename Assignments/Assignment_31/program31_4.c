@@ -5,7 +5,7 @@
 //
 //  Function Name   : Digits
 //  Input           : pointer, int
-//  Output          : int
+//  Output          : void
 //  Description     : WAP accept N number from user, display 3 digit elemets  .
 //  Date            : 26/12/2026
 //  Author          : Jayesh Devidas Patil
